@@ -57,7 +57,9 @@ Title your Issue `Add Support for ${INVERTER MODEL}`.
 
 Now the fun challenge: there is likely to be a `Data` array in the curl output. Each number in this array is a sensor value.
 
-We will need to determine which sensor values correspond to which element in the `Data` array. One of the existing inverters might already have most of the right values. You can see an example of this mapping [here](https://github.com/squishykid/solax/blob/d3b6b6d44e8caac8c8aeee287746e22d18a3e74e/solax/inverter.py#L176).
+You will need to determine which sensor values correspond to which element in the `Data` array. One of the existing inverters might already have most of the right values. You can see an example of this mapping [here](https://github.com/squishykid/solax/blob/d3b6b6d44e8caac8c8aeee287746e22d18a3e74e/solax/inverter.py#L176).
+
+Please include this information in the issue.
 
 In the example, the 'PV1 Current' is the 0th element in the `Data` array and so on.
 
